@@ -16,8 +16,9 @@ SETUP
 COMMAND LINE EXAMPLE (Windows; replace the JAR path with your downloaded connector JAR):
 From the ToDoListManagement folder:
 
-javac -cp ".;mysql-connector-j-<version>.jar" -d out src/database/DBConnection.java src/model/Task.java src/service/TaskOperations.java src/service/TaskNotFoundException.java src/service/TaskService.java src/main/Main.java
-java -cp "out;mysql-connector-j-<version>.jar" main.Main
+javac -cp ".;mysql-connector-j-26.10.0.jar" -d out src/database/DBConnection.java src/model/Task.java src/service/TaskOperations.java src/service/TaskNotFoundException.java src/service/TaskService.java src/main/ToDoList.java
+
+java -cp "out;mysql-connector-j-26.10.0.jar" main.TodoList
 
 On macOS/Linux, use : instead of ; in the classpath.
 
